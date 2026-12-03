@@ -1,0 +1,14 @@
+# LoRA config for the CPU demo base model (Salesforce/codegen-350M-multi).
+# CodeGen (GPT-J style) attention/MLP projection module names differ from
+# StarCoder2's Llama-style naming used in configs/lora.yaml.
+r: 8
+lora_alpha: 16
+lora_dropout: 0.05
+bias: none
+task_type: CAUSAL_LM
+
+target_modules:
+  - qkv_proj
+  - out_proj
+  - fc_in
+  - fc_out

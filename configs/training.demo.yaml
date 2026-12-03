@@ -1,0 +1,21 @@
+# CPU-friendly training config for the small demo model (codegen-350M-multi).
+# Small batch size, no bf16/gradient checkpointing (not worth it on CPU for a
+# model this size), few epochs since the seed dataset is tiny and meant only
+# to prove that fine-tuning teaches the model to follow the prompt format.
+output_dir: outputs/codegen-350m-codecoach-vi
+num_train_epochs: 3
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 2
+gradient_accumulation_steps: 4
+learning_rate: 2.0e-4
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+weight_decay: 0.0
+logging_steps: 5
+eval_strategy: epoch
+save_strategy: epoch
+save_total_limit: 1
+bf16: false
+gradient_checkpointing: false
+report_to: none
+seed: 42

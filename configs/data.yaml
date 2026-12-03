@@ -1,0 +1,29 @@
+# Target languages and per-language sampling weights.
+# Weights let you balance languages with unequal data volume so the adapter
+# doesn't overfit to whichever language has the most examples.
+languages:
+  javascript:
+    dir: data/raw/javascript
+    weight: 1.0
+  html:
+    dir: data/raw/html
+    weight: 0.8
+  css:
+    dir: data/raw/css
+    weight: 0.8
+  sql:
+    dir: data/raw/sql
+    weight: 1.0
+  python:
+    dir: data/raw/python
+    weight: 1.0
+  csharp:
+    dir: data/raw/csharp
+    weight: 1.0
+  java:
+    dir: data/raw/java
+    weight: 1.0
+
+val_split: 0.05
+seed: 42
+processed_dir: data/processed

@@ -1,0 +1,26 @@
+# Local accounts and secrets
+.env
+.env.*
+!.env.example
+data/*.db
+data/*.db-*
+data/*.sqlite*
+
+# Model weights, checkpoints and generated datasets
+outputs/
+data/processed/
+data/processed-literature/
+data/geo/
+data/raw/*/geo_generated.jsonl
+
+# Python and editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.vscode/

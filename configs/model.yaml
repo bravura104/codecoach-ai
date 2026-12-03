@@ -1,0 +1,13 @@
+# Base model + tokenizer configuration
+base_model: bigcode/starcoder2-7b
+tokenizer: bigcode/starcoder2-7b
+max_seq_len: 2048
+trust_remote_code: false
+
+# 4-bit QLoRA quantization (bitsandbytes). Requires Linux/WSL + NVIDIA GPU.
+# Set load_in_4bit: false to fall back to full-precision / LoRA-only (needs more VRAM).
+quantization:
+  load_in_4bit: true
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_compute_dtype: bfloat16
+  bnb_4bit_use_double_quant: true

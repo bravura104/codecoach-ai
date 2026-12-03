@@ -1,0 +1,14 @@
+torch>=2.2
+transformers>=4.40
+peft>=0.10
+accelerate>=0.29
+bitsandbytes>=0.43; platform_system != "Windows"
+datasets>=2.18
+evaluate>=0.4
+sentencepiece>=0.2
+tqdm>=4.66
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+pyyaml>=6.0
+pytest>=8.0

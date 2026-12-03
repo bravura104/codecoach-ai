@@ -1,0 +1,2 @@
+{"instruction": "Write CSS for a responsive 3-column grid that collapses to 1 column on mobile.", "input": "", "output": ".grid {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 1rem;\n}\n\n@media (max-width: 600px) {\n  .grid {\n    grid-template-columns: 1fr;\n  }\n}"}
+{"instruction": "Write CSS for a centered card with a soft shadow and rounded corners.", "input": "", "output": ".card {\n  max-width: 400px;\n  margin: 0 auto;\n  padding: 1.5rem;\n  border-radius: 12px;\n  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);\n  background: #fff;\n}"}

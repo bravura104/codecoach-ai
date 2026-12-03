@@ -1,0 +1,14 @@
+# Demo / CPU smoke-test configuration.
+#
+# This is NOT the production StarCoder2 target model — it's a small
+# (~350M parameter) base code model that runs on CPU so you can stand up the
+# server and interact with it today, without a GPU. Swap back to
+# configs/model.yaml (StarCoder2 + QLoRA) once you have GPU access for real
+# fine-tuning and better quality.
+base_model: Salesforce/codegen-350M-multi
+tokenizer: Salesforce/codegen-350M-multi
+max_seq_len: 1024
+trust_remote_code: false
+
+quantization:
+  load_in_4bit: false

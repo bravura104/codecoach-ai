@@ -1,0 +1,11 @@
+languages:
+  han_viet:
+    dir: data/raw/han_viet
+  tho_luc_bat:
+    dir: data/raw/tho_luc_bat
+  tho_duong_luat:
+    dir: data/raw/tho_duong_luat
+val_split: 0.2
+stratified_split: true
+seed: 42
+processed_dir: data/processed-literature

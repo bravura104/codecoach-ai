@@ -1,0 +1,12 @@
+# Colab free tier (T4, 16 GB, no bf16). 4-bit StarCoder2-7B with fp16 compute.
+# If you hit out-of-memory errors, switch base_model/tokenizer to bigcode/starcoder2-3b.
+base_model: bigcode/starcoder2-7b
+tokenizer: bigcode/starcoder2-7b
+max_seq_len: 1024
+trust_remote_code: false
+
+quantization:
+  load_in_4bit: true
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_compute_dtype: float16
+  bnb_4bit_use_double_quant: true
